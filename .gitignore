@@ -45,6 +45,12 @@ ScaffoldingReadMe.txt
 CodeCoverage/
 .vs/
 
+# SQL Server Data Tools (SSDT) and database project files
+*.dbmdl
+*.jfm
+*.pdb
+*.sqlproj.user
+
 # MSBuild Binary and Structured Log
 *.binlog
 
